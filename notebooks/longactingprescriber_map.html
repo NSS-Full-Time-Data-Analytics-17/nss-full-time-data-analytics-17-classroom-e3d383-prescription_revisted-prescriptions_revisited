@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    
+        <script>
+            L_NO_TOUCH = false;
+            L_DISABLE_3D = false;
+        </script>
+    
+    <style>html, body {width: 100%;height: 100%;margin: 0;padding: 0;}</style>
+    <style>#map {position:absolute;top:0;bottom:0;right:0;left:0;}</style>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_8a0557c3bb121877c36fd74a55188a3e {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_8a0557c3bb121877c36fd74a55188a3e" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_8a0557c3bb121877c36fd74a55188a3e = L.map(
+                "map_8a0557c3bb121877c36fd74a55188a3e",
+                {
+                    center: [35.976903155776945, -85.50178408725891],
+                    crs: L.CRS.EPSG3857,
+                    zoom: 12,
+                    zoomControl: true,
+                    preferCanvas: false,
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_89d71db904f627bc56654df04b7eaefa = L.tileLayer(
+                "https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {"attribution": "Data by \u0026copy; \u003ca target=\"_blank\" href=\"http://openstreetmap.org\"\u003eOpenStreetMap\u003c/a\u003e, under \u003ca target=\"_blank\" href=\"http://www.openstreetmap.org/copyright\"\u003eODbL\u003c/a\u003e.", "detectRetina": false, "maxNativeZoom": 18, "maxZoom": 18, "minZoom": 0, "noWrap": false, "opacity": 1, "subdomains": "abc", "tms": false}
+            ).addTo(map_8a0557c3bb121877c36fd74a55188a3e);
+        
+    
+            var marker_f85a07049e2d001d2633f4f15b5ba865 = L.marker(
+                [36.502980595631875, -84.52335713058334],
+                {}
+            ).addTo(map_8a0557c3bb121877c36fd74a55188a3e);
+        
+    
+            var div_icon_7bd6bd09533ec0a876eaa262c9623c85 = L.divIcon({"className": "empty", "html": "\u003cdiv style=\"font-size: 14pt; color: black; background-color: white; border: 2px solid blue; border-radius: 50%; width: 30px; height: 30px; text-align: center; line-height: 28px;\"\u003e1\u003c/div\u003e", "iconAnchor": [15, 15], "iconSize": [30, 30]});
+            marker_f85a07049e2d001d2633f4f15b5ba865.setIcon(div_icon_7bd6bd09533ec0a876eaa262c9623c85);
+        
+    
+        var popup_aac452cf88d9857bbb38a05a473c6f90 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_6904787947ce0248dfeac79fe4d4c473 = $(`<div id="html_6904787947ce0248dfeac79fe4d4c473" style="width: 100.0%; height: 100.0%;">     <b>Rank 1: DAVID COFFEY</b><br>     Claims: 9275<br>     City: ONEIDA     </div>`)[0];
+                popup_aac452cf88d9857bbb38a05a473c6f90.setContent(html_6904787947ce0248dfeac79fe4d4c473);
+            
+        
+
+        marker_f85a07049e2d001d2633f4f15b5ba865.bindPopup(popup_aac452cf88d9857bbb38a05a473c6f90)
+        ;
+
+        
+    
+    
+            var marker_419c5186816edff505b8e5350b602ac4 = L.marker(
+                [35.97405965, -85.03988419772706],
+                {}
+            ).addTo(map_8a0557c3bb121877c36fd74a55188a3e);
+        
+    
+            var div_icon_6ba58a6b230c764103717f82d83bbc6d = L.divIcon({"className": "empty", "html": "\u003cdiv style=\"font-size: 14pt; color: black; background-color: white; border: 2px solid blue; border-radius: 50%; width: 30px; height: 30px; text-align: center; line-height: 28px;\"\u003e2\u003c/div\u003e", "iconAnchor": [15, 15], "iconSize": [30, 30]});
+            marker_419c5186816edff505b8e5350b602ac4.setIcon(div_icon_6ba58a6b230c764103717f82d83bbc6d);
+        
+    
+        var popup_d050e04b4a112e3e176cce64a34e2366 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_a7058055fa30ce30acf830d3daa334ac = $(`<div id="html_a7058055fa30ce30acf830d3daa334ac" style="width: 100.0%; height: 100.0%;">     <b>Rank 2: JUSTIN KINDRICK</b><br>     Claims: 8405<br>     City: CROSSVILLE     </div>`)[0];
+                popup_d050e04b4a112e3e176cce64a34e2366.setContent(html_a7058055fa30ce30acf830d3daa334ac);
+            
+        
+
+        marker_419c5186816edff505b8e5350b602ac4.bindPopup(popup_d050e04b4a112e3e176cce64a34e2366)
+        ;
+
+        
+    
+    
+            var marker_3e0ad4393eac04a0ec930308b5bffd8c = L.marker(
+                [35.9272246, -84.09751465034728],
+                {}
+            ).addTo(map_8a0557c3bb121877c36fd74a55188a3e);
+        
+    
+            var div_icon_2b265963c2a2709b1ee400f2c8792495 = L.divIcon({"className": "empty", "html": "\u003cdiv style=\"font-size: 14pt; color: black; background-color: white; border: 2px solid blue; border-radius: 50%; width: 30px; height: 30px; text-align: center; line-height: 28px;\"\u003e3\u003c/div\u003e", "iconAnchor": [15, 15], "iconSize": [30, 30]});
+            marker_3e0ad4393eac04a0ec930308b5bffd8c.setIcon(div_icon_2b265963c2a2709b1ee400f2c8792495);
+        
+    
+        var popup_6fd146a2fc2cc8929dad1355c37a77be = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_1c8a5665a0dfbd2c9a5b5f29fa413bf0 = $(`<div id="html_1c8a5665a0dfbd2c9a5b5f29fa413bf0" style="width: 100.0%; height: 100.0%;">     <b>Rank 3: SHARON CATHERS</b><br>     Claims: 7274<br>     City: KNOXVILLE     </div>`)[0];
+                popup_6fd146a2fc2cc8929dad1355c37a77be.setContent(html_1c8a5665a0dfbd2c9a5b5f29fa413bf0);
+            
+        
+
+        marker_3e0ad4393eac04a0ec930308b5bffd8c.bindPopup(popup_6fd146a2fc2cc8929dad1355c37a77be)
+        ;
+
+        
+    
+    
+            var marker_a0bc1214f212b0d28f1d8689eafd2f1d = L.marker(
+                [36.515656, -82.25706356259057],
+                {}
+            ).addTo(map_8a0557c3bb121877c36fd74a55188a3e);
+        
+    
+            var div_icon_9efafcf77469984fe14c6affcb7fbf9a = L.divIcon({"className": "empty", "html": "\u003cdiv style=\"font-size: 14pt; color: black; background-color: white; border: 2px solid blue; border-radius: 50%; width: 30px; height: 30px; text-align: center; line-height: 28px;\"\u003e4\u003c/div\u003e", "iconAnchor": [15, 15], "iconSize": [30, 30]});
+            marker_a0bc1214f212b0d28f1d8689eafd2f1d.setIcon(div_icon_9efafcf77469984fe14c6affcb7fbf9a);
+        
+    
+        var popup_c119cce756219d7eeb43e86946677a55 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_6a345be95aece4f61c0d238d18797fe5 = $(`<div id="html_6a345be95aece4f61c0d238d18797fe5" style="width: 100.0%; height: 100.0%;">     <b>Rank 4: MICHELLE PAINTER</b><br>     Claims: 5709<br>     City: BRISTOL     </div>`)[0];
+                popup_c119cce756219d7eeb43e86946677a55.setContent(html_6a345be95aece4f61c0d238d18797fe5);
+            
+        
+
+        marker_a0bc1214f212b0d28f1d8689eafd2f1d.bindPopup(popup_c119cce756219d7eeb43e86946677a55)
+        ;
+
+        
+    
+    
+            var marker_fcd489e855f5286b726067c60ba0b25e = L.marker(
+                [36.4323766, -84.8992277],
+                {}
+            ).addTo(map_8a0557c3bb121877c36fd74a55188a3e);
+        
+    
+            var div_icon_90287d1f05b7a1b30c00648b1ecdfe2d = L.divIcon({"className": "empty", "html": "\u003cdiv style=\"font-size: 14pt; color: black; background-color: white; border: 2px solid blue; border-radius: 50%; width: 30px; height: 30px; text-align: center; line-height: 28px;\"\u003e5\u003c/div\u003e", "iconAnchor": [15, 15], "iconSize": [30, 30]});
+            marker_fcd489e855f5286b726067c60ba0b25e.setIcon(div_icon_90287d1f05b7a1b30c00648b1ecdfe2d);
+        
+    
+        var popup_02aeb8e0c9d0ad777806a5ed209a7a1d = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_13bb8466b8812cb66fa60c4d2be80dd9 = $(`<div id="html_13bb8466b8812cb66fa60c4d2be80dd9" style="width: 100.0%; height: 100.0%;">     <b>Rank 5: RICHARD CLARK</b><br>     Claims: 5607<br>     City: JAMESTOWN     </div>`)[0];
+                popup_02aeb8e0c9d0ad777806a5ed209a7a1d.setContent(html_13bb8466b8812cb66fa60c4d2be80dd9);
+            
+        
+
+        marker_fcd489e855f5286b726067c60ba0b25e.bindPopup(popup_02aeb8e0c9d0ad777806a5ed209a7a1d)
+        ;
+
+        
+    
+    
+            var marker_dfbf0dba9f5f8e771f77762cf7196f6e = L.marker(
+                [35.869488000000004, -86.44359714285714],
+                {}
+            ).addTo(map_8a0557c3bb121877c36fd74a55188a3e);
+        
+    
+            var div_icon_2366e4551465f08ab84d1f6b33144da2 = L.divIcon({"className": "empty", "html": "\u003cdiv style=\"font-size: 14pt; color: black; background-color: white; border: 2px solid blue; border-radius: 50%; width: 30px; height: 30px; text-align: center; line-height: 28px;\"\u003e6\u003c/div\u003e", "iconAnchor": [15, 15], "iconSize": [30, 30]});
+            marker_dfbf0dba9f5f8e771f77762cf7196f6e.setIcon(div_icon_2366e4551465f08ab84d1f6b33144da2);
+        
+    
+        var popup_656a727ad96ddf5178410224810cf3b9 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_dc7aa3e06e3de348947d49b03ca7604c = $(`<div id="html_dc7aa3e06e3de348947d49b03ca7604c" style="width: 100.0%; height: 100.0%;">     <b>Rank 6: JAMES LADSON</b><br>     Claims: 5423<br>     City: MURFREESBORO     </div>`)[0];
+                popup_656a727ad96ddf5178410224810cf3b9.setContent(html_dc7aa3e06e3de348947d49b03ca7604c);
+            
+        
+
+        marker_dfbf0dba9f5f8e771f77762cf7196f6e.bindPopup(popup_656a727ad96ddf5178410224810cf3b9)
+        ;
+
+        
+    
+    
+            var marker_694be1a520cc833f1f5adc3221e29bdf = L.marker(
+                [36.33889888807458, -84.17088372294552],
+                {}
+            ).addTo(map_8a0557c3bb121877c36fd74a55188a3e);
+        
+    
+            var div_icon_6ae52bd3910e00142085a802ae1023e8 = L.divIcon({"className": "empty", "html": "\u003cdiv style=\"font-size: 14pt; color: black; background-color: white; border: 2px solid blue; border-radius: 50%; width: 30px; height: 30px; text-align: center; line-height: 28px;\"\u003e7\u003c/div\u003e", "iconAnchor": [15, 15], "iconSize": [30, 30]});
+            marker_694be1a520cc833f1f5adc3221e29bdf.setIcon(div_icon_6ae52bd3910e00142085a802ae1023e8);
+        
+    
+        var popup_bc02d89c12251e602778fa38ff270e98 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_aae7a9ce9f0e3d583ccfc04db1be5ff6 = $(`<div id="html_aae7a9ce9f0e3d583ccfc04db1be5ff6" style="width: 100.0%; height: 100.0%;">     <b>Rank 7: ALICIA TAYLOR</b><br>     Claims: 5088<br>     City: LA FOLLETTE     </div>`)[0];
+                popup_bc02d89c12251e602778fa38ff270e98.setContent(html_aae7a9ce9f0e3d583ccfc04db1be5ff6);
+            
+        
+
+        marker_694be1a520cc833f1f5adc3221e29bdf.bindPopup(popup_bc02d89c12251e602778fa38ff270e98)
+        ;
+
+        
+    
+    
+            var marker_f72a90c60709602722d666e08657f39d = L.marker(
+                [35.9516352, -83.93088187962596],
+                {}
+            ).addTo(map_8a0557c3bb121877c36fd74a55188a3e);
+        
+    
+            var div_icon_66343341a035dd2aeb1f6bd36d47fdfc = L.divIcon({"className": "empty", "html": "\u003cdiv style=\"font-size: 14pt; color: black; background-color: white; border: 2px solid blue; border-radius: 50%; width: 30px; height: 30px; text-align: center; line-height: 28px;\"\u003e8\u003c/div\u003e", "iconAnchor": [15, 15], "iconSize": [30, 30]});
+            marker_f72a90c60709602722d666e08657f39d.setIcon(div_icon_66343341a035dd2aeb1f6bd36d47fdfc);
+        
+    
+        var popup_2852c5d4c75cb184a87ad52c84b9556a = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_4f1cc219250cb434ee8169ad14ac65da = $(`<div id="html_4f1cc219250cb434ee8169ad14ac65da" style="width: 100.0%; height: 100.0%;">     <b>Rank 8: JENNIFER GREEN</b><br>     Claims: 4979<br>     City: KNOXVILLE     </div>`)[0];
+                popup_2852c5d4c75cb184a87ad52c84b9556a.setContent(html_4f1cc219250cb434ee8169ad14ac65da);
+            
+        
+
+        marker_f72a90c60709602722d666e08657f39d.bindPopup(popup_2852c5d4c75cb184a87ad52c84b9556a)
+        ;
+
+        
+    
+    
+            var marker_0fb02d460b07676b85bd2097f5d46dfd = L.marker(
+                [35.128061174063035, -89.7947183241014],
+                {}
+            ).addTo(map_8a0557c3bb121877c36fd74a55188a3e);
+        
+    
+            var div_icon_f343ede4384b1ee8e7fcd03761ac7e2b = L.divIcon({"className": "empty", "html": "\u003cdiv style=\"font-size: 14pt; color: black; background-color: white; border: 2px solid blue; border-radius: 50%; width: 30px; height: 30px; text-align: center; line-height: 28px;\"\u003e9\u003c/div\u003e", "iconAnchor": [15, 15], "iconSize": [30, 30]});
+            marker_0fb02d460b07676b85bd2097f5d46dfd.setIcon(div_icon_f343ede4384b1ee8e7fcd03761ac7e2b);
+        
+    
+        var popup_982ac131d34e5eacaf033ac893fa82b8 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_a0d9a2e4343873a383f73dd69fdd4e29 = $(`<div id="html_a0d9a2e4343873a383f73dd69fdd4e29" style="width: 100.0%; height: 100.0%;">     <b>Rank 9: SHERYL KIRK</b><br>     Claims: 4874<br>     City: CORDOVA     </div>`)[0];
+                popup_982ac131d34e5eacaf033ac893fa82b8.setContent(html_a0d9a2e4343873a383f73dd69fdd4e29);
+            
+        
+
+        marker_0fb02d460b07676b85bd2097f5d46dfd.bindPopup(popup_982ac131d34e5eacaf033ac893fa82b8)
+        ;
+
+        
+    
+    
+            var marker_6aff57944c5b01d47427a93351097813 = L.marker(
+                [35.12865085, -89.86071256181081],
+                {}
+            ).addTo(map_8a0557c3bb121877c36fd74a55188a3e);
+        
+    
+            var div_icon_af42e975fa476325feb66eb739ec80f2 = L.divIcon({"className": "empty", "html": "\u003cdiv style=\"font-size: 14pt; color: black; background-color: white; border: 2px solid blue; border-radius: 50%; width: 30px; height: 30px; text-align: center; line-height: 28px;\"\u003e10\u003c/div\u003e", "iconAnchor": [15, 15], "iconSize": [30, 30]});
+            marker_6aff57944c5b01d47427a93351097813.setIcon(div_icon_af42e975fa476325feb66eb739ec80f2);
+        
+    
+        var popup_000ee5d586b022940b690ee395c4425c = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_c66d97a1b633b324faec25f74b1d9fa6 = $(`<div id="html_c66d97a1b633b324faec25f74b1d9fa6" style="width: 100.0%; height: 100.0%;">     <b>Rank 10: CAYCE REDDING</b><br>     Claims: 4851<br>     City: MEMPHIS     </div>`)[0];
+                popup_000ee5d586b022940b690ee395c4425c.setContent(html_c66d97a1b633b324faec25f74b1d9fa6);
+            
+        
+
+        marker_6aff57944c5b01d47427a93351097813.bindPopup(popup_000ee5d586b022940b690ee395c4425c)
+        ;
+
+        
+    
+</script>
+</html>
