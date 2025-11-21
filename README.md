@@ -30,8 +30,9 @@ Practice learning why types of questions can, and can not, be answered with the 
 
 5. Top prescribers
   a. Where are the top 10 opioid prescribers located?
-  b. Who is the top prescriber in each county?
+  b. Who is the top prescriber in each county? 
   c. What proportion of opioids are prescribed by the top 10 prescribers?  Top 50? Top 100?
+ 
 
 6. Nashville - Davidson County
   a. Which zip codes in Davidson County have the most opioids prescribed?
